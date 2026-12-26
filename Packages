@@ -8,7 +8,11 @@ Depends: firmware (>= 9.3), firmware (<< 11.0), ldid, uikittools
 Maintainer: Hann8n
 Author: Hann8n
 Installed-Size: 2034
-Icon: file:///Library/Application%20Support/SmartGymHevy/CydiaIcon.png
+Icon: https://jackhannon.net/cydia/CydiaIcon.png
+Homepage: https://jackhannon.net/cydia/
+Depiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.smartgymhevy/
+SileoDepiction: https://jackhannon.net/cydia/depictions/io.github.hann8n.smartgymhevy.json
+Tag: purpose::extension, role::enduser, compatible_min::ios9.3, compatible_max::ios10.3.4
 Filename: debs/io.github.hann8n.smartgymhevy_1.2.1_iphoneos-arm.deb
 Size: 1818642
 MD5sum: 201c0cbd57df5765391082a3341795ea
